@@ -17,7 +17,7 @@ The notebook [`image_captioning.ipynb`](image_captioning.ipynb):
    ```
    Restart the kernel afterwards if anything was installed.
 2. **Java.** METEOR and the PTB tokenizer of `pycocoevalcap` run in Java. Install a 64-bit JDK (for example [Eclipse Adoptium](https://adoptium.net/)).
-3. **Data.** Download Flickr8k and place it as follows. It is not stored in the repository (about 1.1 GB).
+3. **Data.** Download Flickr8k from [Kaggle](https://www.kaggle.com/datasets/adityajn105/flickr8k) and place it as follows. It is not stored in the repository (about 1.1 GB).
    ```
    data/
    ├── captions.txt   # columns: image, caption
